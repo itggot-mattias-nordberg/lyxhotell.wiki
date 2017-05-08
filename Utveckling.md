@@ -6,3 +6,7 @@ Nästa lektion är webbutveckling vilket betyder att jag skall planera layout p�
 ### Fredag 5/5-2017 
 
 Jag jobbade på min bränna. Jag började även med HTML koden, hittade passande bilder och började kolla på hur jag skall använda en spritesheat. Nästa lektion är grägrä då jag skall skriva en kortfattad målanalys och börja fundera på konflikter. Om jag hinner använder jag även tiden till webbutvecklingen. 
+
+### Måndag 8/5-2017
+
+Jag gjorde en målanalys men hann inte med att göra konflikterna. Skrev dock upp olika förslag på vad konflikterna kan vara. Nästa gränsnittslektion skall jag skriva klart konflikterna. Nästa webbutvecklingslektion skall jag fortsätta med att skapa hemsidan med fina bilder mm. 
