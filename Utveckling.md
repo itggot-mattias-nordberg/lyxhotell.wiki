@@ -10,3 +10,12 @@ Jag jobbade på min bränna. Jag började även med HTML koden, hittade passande
 ### Måndag 8/5-2017
 
 Jag gjorde en målanalys men hann inte med att göra konflikterna. Skrev dock upp olika förslag på vad konflikterna kan vara. Nästa gränsnittslektion skall jag skriva klart konflikterna. Nästa webbutvecklingslektion skall jag fortsätta med att skapa hemsidan med fina bilder mm. 
+
+### Måndag 15/5-2017 
+Jag skrev klart konflikterna samt fortsatte med hemsidans upplägg. Nästa lektion skall jag försöka bli klar med första sidan så jag vill ha den.
+
+### Måndag 29/5-2017
+Jag börjar få till hemsidan men har fortfarande en hal del kvar. Jag är klar med spritesheet vilket är skönt. Jag skall nästa lektion försöka få klart alla sidor på hemsidan. 
+
+### Tisdag 30/5-2017
+Jag har gjort klart tre av fyra sidor, saknar dock javascript, skall fixa det till sidan "boka". Nästa lektion är den sista och då måste jag bli klar med alla sidor samt javascript. Jag fpr inte glömma att validera koden. 
