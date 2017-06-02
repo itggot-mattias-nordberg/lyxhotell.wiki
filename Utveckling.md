@@ -18,4 +18,7 @@ Jag skrev klart konflikterna samt fortsatte med hemsidans upplägg. Nästa lekti
 Jag börjar få till hemsidan men har fortfarande en hal del kvar. Jag är klar med spritesheet vilket är skönt. Jag skall nästa lektion försöka få klart alla sidor på hemsidan. 
 
 ### Tisdag 30/5-2017
-Jag har gjort klart tre av fyra sidor, saknar dock javascript, skall fixa det till sidan "boka". Nästa lektion är den sista och då måste jag bli klar med alla sidor samt javascript. Jag fpr inte glömma att validera koden. 
+Jag har gjort klart tre av fyra sidor, saknar dock javascript, skall fixa det till sidan "boka". Nästa lektion är den sista och då måste jag bli klar med alla sidor samt javascript. Jag får inte glömma att validera koden. 
+
+### Fredag 5/5-2017 
+Det sista på sidan gjordes klart och jag glömde inte att validera. Resultatet blev okej. 
