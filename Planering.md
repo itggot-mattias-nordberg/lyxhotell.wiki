@@ -1,0 +1,1 @@
+Jag skall skapa en sida som underlättar personer som vill besöka lyxhotellet i Varberg.Hemidan skall visa många fina bilder för att intresserade besökare skall bli ännu mer intresserade. Hemsidan skall vara anpassad för desktop, iPhone 6 och iPad.
