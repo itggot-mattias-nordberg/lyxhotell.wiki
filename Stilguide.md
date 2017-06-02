@@ -8,47 +8,43 @@ Menys skal inte ha en vit bakgrund.
 
 Exempel på ruta:![Ruta](https://puu.sh/w90Oe/d118ce8e3e.jpg)
 
-Rutor skall ha en ram på 1px med färg enligt färgchemat.
-
-I vita samt andra ljusa rutor har texten alltid färgen #95989A, annars är färgen vit.
-
 ## Ikoner
-Generellt gäller rundade hörn för ikonerna. Exempel på det är:
+Generellt gäller spetsiga ikoner. Exempel på det är:![ikon](https://puu.sh/w9131/ca15b7cca3.jpg)
 
-Ikonen för en meny är en pil med rundade hörn. 
+Ikonen för en meny är en spetsig pil som ett "V" som bilden ovan.  
 
-Ikonen för att lägga till saker är ett tjockare + med rundade hörn. 
-
-Ikonen för att ta bort saker är ett tjockare x med rundade hörn. 
-
-## Menyer
-Menyer har rundade hörn på alla hörn utom det närmst ikonen för menyn. Rundning på menyer är 20px.
-
-Menyn skall endast ha korta ord eller delar av ord som är relevanta för att veta vart länken leder. Ett exempel är ”Check” för att komma till en checklista.
+Ikonen för att gå vidare är en likadan pil fast år sidan, gå tillbaka är samma men åt andra hållet. 
 
 ## Färgschema
-Det färgschema som följs är pastellfärger. Detta får appen att bli mer livlig.  
+Det färgschema som följs är pastellfärger. Detta får appen att bli mer inbjudande.  
 
 ![Pastell](http://biarask.se/farg_stil/bilder/fyra-var.png)
 
 Grunden till färgschemat ligger i denna länk:   https://tinyurl.com/mure2jt. 
 
-
 ## Header
-Headern skall ha ett eller flera ord i mitten som får användaren att veta vilken sida den är inne på. Utöver texten skall det endast finnas en knapp för menyn och om nödvändigt en knapp för att söka på sidan. 
+Headern skall vara en rad med tydliga namn som visar exakt vad sidan innehållet.
+
+Headern skall endast ha ett eller två ord som är relevanta för att veta vart länken leder. Ett exempel är ”Boka” för att komma till bokningssidan.
 
 ## Tecken
-All text på sidan, förutom stora textblock, skall ha typsnittet Gabriola. 
+All text på sidan, förutom stora textblock, skall ha typsnittet Josefin Slab. 
 
-Vid stora textblock används Arial.
+Vid stora textblock används Maven Pro.
 
 Teckensnittet spelar roll på hur mycket som finns i blocket.
 
 * Vid endast ord för t.ex. navigering används 50px. 
-* Header 55px.
-* Knappar 20px.
+* Header 60px.
+* Knappar 40px.
 
 ## Popup
-Det är endast popups där man måste skriva i något som har en skugga i bakgrunden.
+Popups är undantaget med genomskinlighet. Popups skall alltså ha en helvit bakgrund för att visa att det är viktigt.
 
-Popups skall vara tydliga och endast förekomma för att användaren lättare skall förstå vad som skall göras.
+Popups skall användas för att leda användaren vidare.
+
+## Knappar 
+Knappar skall ha en utstickande färg för att den skall vara extra tydlig. 
+
+Exempel:
+![Boka](https://puu.sh/w91AT/a22c234d86.jpg)
